@@ -22,7 +22,7 @@ const Approutes = () => {
 
       <Route path="/product/Khmer" element={<ShopKhmerMoive />} />
       <Route path="/product/Korea" element={<ShopKoreaMovie />} />
-              {/* Detail Page */}
+            {/* Detail Page */}
       <Route path="/product/detail/:id" element={<ProductDetail />} />
       <Route path="/product/Khmer/detail/:id" element={<DetailKhmerMoive />} />
       <Route path="/product/Korea/detail/:id" element={<DetailkoreaMovie />} />
